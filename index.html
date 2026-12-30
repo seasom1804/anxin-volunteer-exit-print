@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>安心驿站｜志愿者退出与持续保密确认书套打插件</title>
+  <script type="module" crossorigin src="./assets/index-TN_nrtDj.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dx9lt5zv.css">
+</head>
+<body>
+  <!-- 仅在屏幕显示的操作栏，打印时自动隐藏 -->
+  <header class="toolbar no-print">
+    <div class="toolbar-top">
+      <div class="brand">
+        <span class="brand-badge">安心驿站</span>
+        <span class="brand-title">退出确认书套打存档</span>
+      </div>
+      <span id="envStatus" class="status-pill">连接飞书中…</span>
+    </div>
+    <div class="toolbar-controls">
+      <select id="recordSelect" class="record-select" aria-label="选择志愿者记录">
+        <option value="">正在加载退出申请记录…</option>
+      </select>
+      <button id="refreshBtn" class="btn btn-secondary" title="刷新最新记录">刷新</button>
+      <button id="printBtn" class="btn btn-primary">🖨️ 打印 / 存PDF</button>
+    </div>
+    <div id="hintBar" class="hint-bar">提示：在左侧表格点击任意志愿者行，或上方下拉切换，即可实时预览并一键打印 A4 正式确认书（含手写签名）。</div>
+  </header>
+
+  <!-- A4 正式打印存档区域 -->
+  <main class="preview-stage">
+    <article id="printSheet" class="a4-sheet">
+      <!-- 动态渲染 A4 安心驿站志愿者退出与持续保密确认书 -->
+    </article>
+  </main>
+
+</body>
+</html>
